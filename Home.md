@@ -1,9 +1,9 @@
-Welcome to the ECG-SIGNAL-PARAMETERS-DECODER wiki!
-ECG Signal parameters are used by the doctor to check the performance of heart in human beings.
-Below are the ECG signal parameters calculated by algorithm
-1. PR interval
-2. QT interval
-3. QTc interval
-4. ST interval
-5. QRS interval
-6. QRS axis
+# Welcome to the ECG-SIGNAL-PARAMETERS-DECODER wiki!
+_ECG Signal parameters are used by the doctor to check the performance of heart in human beings._
+_Below are the ECG signal parameters calculated by algorithm_
+_1. PR interval_
+_2. QT interval_
+_3. QTc interval_
+_4. ST interval_
+_5. QRS interval_
+_6. QRS axis_
